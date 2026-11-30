@@ -1,0 +1,22 @@
+/* Responsive rules kept separate so layout changes are easy to maintain. */
+@media (max-width: 760px) {
+  :root { --gutter: 7vw; }
+  .site-header { position: relative; z-index: 2; }
+  .menu-toggle { display: block; padding: .25rem 0; font-size: .75rem; cursor: pointer; }
+  .site-nav { display: none; position: absolute; top: 4.5rem; right: var(--gutter); left: var(--gutter); flex-direction: column; gap: 0; border-top: 1px solid var(--color-ink); background: var(--color-paper); }
+  .site-nav.is-open { display: flex; }
+  .site-nav a { border-bottom: 1px solid var(--color-line); padding: .9rem 0; }
+  .hero { min-height: auto; padding-block: 3rem 4rem; }
+  .hero-grid, .two-column { grid-template-columns: 1fr; gap: 3rem; }
+  .hero-profile { justify-self: start; width: min(100%, 22rem); }
+  .section-heading { display: block; }
+  .section-note { margin-top: 2rem; }
+  .project-grid { grid-template-columns: 1fr; gap: 3.5rem; }
+  .project-meta { min-height: 0; }
+  .about-highlights { grid-template-columns: 1fr; gap: 1.5rem; }
+  .skills-list { grid-template-columns: 1fr; }
+}
+
+@media (min-width: 761px) {
+  .hero-copy { padding-left: 0; }
+}

@@ -1,0 +1,13 @@
+:root {
+  --color-ink: #0a0a0a;
+  --color-paper: #f5f5f3;
+  --color-muted: #5f5f59;
+  --color-line: #d8d8d1;
+  --color-accent: #c9a227;
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-display: Georgia, 'Times New Roman', serif;
+  --max-width: 1180px;
+  --gutter: 5vw;
+  --section-space: clamp(4rem, 7vw, 7rem);
+  --transition: 180ms ease;
+}
