@@ -21,7 +21,7 @@ A minimalist, mobile-first portfolio website template built with semantic HTML, 
 
 ## Add your images
 
-Three simple SVG placeholders are included in `assets/images/` as `project-01.svg`, `project-02.svg`, and `project-03.svg`, so the page renders immediately. Replace them with JPG, PNG, or WebP files using clear names such as `project-01.jpg`, then update the corresponding `src` values in `index.html` and write useful `alt` text for each image.
+Project screenshots and the profile image are stored in `assets/images/`. Keep image paths up to date in `index.html` and write useful `alt` text for each image.
 
 ## Change the colors
 

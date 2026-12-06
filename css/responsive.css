@@ -20,3 +20,21 @@
 @media (min-width: 761px) {
   .hero-copy { padding-left: 0; }
 }
+
+@media (max-width: 760px) {
+  .about-layout, .contact-layout { grid-template-columns: 1fr; gap: 3rem; }
+  .skills-groups { grid-template-columns: 1fr; }
+  .project-grid { gap: 2rem; }
+}
+
+@media (max-width: 480px) {
+  .hero-actions { align-items: stretch; flex-direction: column; gap: 12px; }
+  .hero-actions > a { width: 100%; }
+}
+
+@media (max-width: 760px) {
+  .contact-layout { gap: 2.5rem; }
+  .contact-actions { align-items: stretch; flex-direction: column; }
+  .contact-action { width: 100%; }
+  .contact-form { border-radius: .75rem; }
+}
