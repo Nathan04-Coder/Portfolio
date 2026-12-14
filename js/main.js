@@ -23,6 +23,17 @@ const footerName = document.querySelector('.site-footer p');
 if (footerName) footerName.innerHTML = '&copy; 2026 Jonathan Y. Bayutas Jr.';
 
 const contactEmail = 'jonathanbayutas811@gmail.com';
+const gmailComposeUrl = ({ subject = '', body = '' } = {}) => {
+  const params = new URLSearchParams({
+    view: 'cm',
+    fs: '1',
+    tf: '1',
+    to: contactEmail,
+    subject,
+    body,
+  });
+  return `https://mail.google.com/mail/?${params.toString()}`;
+};
 const copyEmailButton = document.querySelector('#copy-email');
 const copyStatus = document.querySelector('#copy-status');
 
@@ -62,8 +73,8 @@ if (contactForm && formStatus) {
     const subject = `Portfolio contact from ${name}`;
     const body = `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
 
-    formStatus.textContent = 'Opening your email app…';
-    window.location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    formStatus.textContent = 'Opening Gmail…';
+    window.location.href = gmailComposeUrl({ subject, body });
   });
 }
 
